@@ -4,8 +4,7 @@
 
 I build web applications end to end: from database design and REST APIs to responsive interfaces and deployment. I'm currently focused on shipping complete, tested and documented projects rather than collecting half-finished ones.
 
-[![Email](https://img.shields.io/badge/Email-talhaenesx%40gmail.com-6C757D?style=flat&logo=gmail&logoColor=white)](mailto:talhaenesx@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-talha--enes--fidan-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talha-enes-fidan/)
+📧 [talhaenesx@gmail.com](mailto:talhaenesx@gmail.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/talha-enes-fidan/) &nbsp;·&nbsp; 🌐 Portfolio (coming soon)
 
 ---
 
@@ -43,4 +42,6 @@ Console-based Pokémon game written in C, featuring turn-based battle mechanics 
 
 ## 📫 Let's connect
 
-I'm always happy to talk about software, share ideas or collaborate on open-source projects. Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/talha-enes-fidan/) or [email](mailto:talhaenesx@gmail.com).
+Open to internship opportunities and happy to talk about software or collaborate on projects.
+
+📧 [talhaenesx@gmail.com](mailto:talhaenesx@gmail.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/talha-enes-fidan/)
